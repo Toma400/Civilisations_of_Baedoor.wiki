@@ -17,6 +17,7 @@ As you might know, I don't discriminate MCreator users, although I'd look really
 For new versions - I will most likely port CoB over to all new versions of Minecraft. The exception could be if update is as small as 1.13/1.17 were, so basically when it is update that will be skipped by many modders, and have small support from community.
 
 For 1.16 - 1.16 is considered as LTS, due to my personal liking of it and modpack that I have on this version. This is why Civilisations will be maintained most probably on 1.16 and actually newest version of Minecraft.
+All versions that were once maintained, will have partial support after my development moves over to next current version. Therefore no features will be added (except for LTS 1.16), but I will fix crash issues, and if there's some important bugs, I may make fixing updates too.
 
 ***
 
