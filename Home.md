@@ -17,3 +17,11 @@ As you might know, I don't discriminate MCreator users, although I'd look really
 For new versions - I will most likely port CoB over to all new versions of Minecraft. The exception could be if update is as small as 1.13/1.17 were, so basically when it is update that will be skipped by many modders, and have small support from community.
 
 For 1.16 - 1.16 is considered as LTS, due to my personal liking of it and modpack that I have on this version. This is why Civilisations will be maintained most probably on 1.16 and actually newest version of Minecraft.
+
+***
+
+**3. I want to make addon/compatibility feature for the mod. Where to find any documentation on this?**
+
+Oh, that's so kind of you! If you want specific compatibility, you can either:
+* [Use integration guide for all pre-made integrations that my mods offer](https://docs.google.com/document/d/1bIDQTtehpMynZPkVQdSPv5qyMQOGycq32o5iurMyOBU/edit?usp=sharing)
+* Contact me via CurseForge or other social link (@TheTrueToma400 on Twitter)
